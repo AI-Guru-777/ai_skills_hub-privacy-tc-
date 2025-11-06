@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Skills Hub — Privacy & Terms</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #050b1a;
+      --card: rgba(11, 18, 36, 0.85);
+      --card-light: rgba(255, 255, 255, 0.75);
+      --text: #f5fbff;
+      --muted: #9aa9c9;
+      --accent: #49b5ed;
+      --accent-secondary: #2de0bc;
+      --border: rgba(73, 181, 237, 0.24);
+      --shadow: 0 26px 60px rgba(4, 7, 19, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(150deg, #050b1a 0%, #0f1f3d 45%, #1d2956 100%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      padding: clamp(56px, 8vw, 96px) clamp(20px, 6vw, 88px) 32px;
+      text-align: center;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0 auto;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.4vw, 1.1rem);
+    }
+
+    main {
+      padding: 0 clamp(20px, 6vw, 88px) clamp(72px, 10vw, 120px);
+      max-width: 980px;
+      margin: 0 auto;
+      display: grid;
+      gap: clamp(32px, 5vw, 52px);
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: clamp(24px, 4vw, 36px);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+    }
+
+    section h2 {
+      margin: 0 0 18px;
+      font-size: clamp(1.6rem, 3vw, 2rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    section h3 {
+      margin: 24px 0 12px;
+      font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    section p {
+      margin: 0 0 12px;
+    }
+
+    section ul {
+      margin: 12px 0 18px 22px;
+      padding: 0;
+      color: var(--muted);
+    }
+
+    section li + li {
+      margin-top: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(73, 181, 237, 0.16);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, rgba(73, 181, 237, 0.14), rgba(45, 224, 188, 0.12));
+      border: 1px solid rgba(73, 181, 237, 0.32);
+    }
+
+    .contact-card a {
+      color: var(--accent-secondary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 48px clamp(20px, 6vw, 88px) 72px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f7ff;
+        --card: rgba(255, 255, 255, 0.82);
+        --text: #131b2c;
+        --muted: #546080;
+        --border: rgba(15, 23, 42, 0.08);
+        --shadow: 0 24px 60px rgba(15, 23, 42, 0.1);
+      }
+
+      body {
+        background: linear-gradient(130deg, #e8f0ff 0%, #dbe8ff 50%, #f9fcff 100%);
+      }
+
+      .badge {
+        background: rgba(73, 181, 237, 0.1);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">AI Skills Hub</span>
+    <h1>Privacy, Terms &amp; Contact</h1>
+    <p>
+      AI Skills Hub is an offline-first learning companion built to help you master AI tools.
+      This page explains how we handle your data, what you agree to when using the app, and how to reach the team.
+    </p>
+  </header>
+
+  <main>
+    <section id="privacy-policy">
+      <h2>Privacy Policy</h2>
+      <p>Effective date: November 2025</p>
+
+      <h3>Overview</h3>
+      <p>
+        AI Skills Hub stores all learning progress, profile information, and preferences locally on your device.
+        We do not run any external database, analytics tracker, or advertising network.
+      </p>
+
+      <h3>Information We Store</h3>
+      <ul>
+        <li>Profile details you provide (display name, email, join date) for a personalized experience.</li>
+        <li>Course progress, completion badges, and certification scores so you can pick up where you left off.</li>
+        <li>Bookmarks and tool favorites saved inside the app for quick access.</li>
+      </ul>
+
+      <h3>How Data Is Used</h3>
+      <ul>
+        <li>Personalization of streaks, badges, and recommendations based on your local progress.</li>
+        <li>Offline access to all learning materials without needing a login or internet connection.</li>
+        <li>Automatically resuming lessons and pre-filling profile forms when you return.</li>
+      </ul>
+
+      <h3>Data Control</h3>
+      <ul>
+        <li>Update or delete your profile information directly from the Profile screen.</li>
+        <li>Uninstalling the app or clearing its system storage removes all locally stored data.</li>
+        <li>Because the app never uploads your data, any backup or sharing is completely your choice.</li>
+      </ul>
+
+      <h3>No Third-Party Tracking</h3>
+      <ul>
+        <li>The current version does not include analytics, ad networks, or third-party trackers.</li>
+        <li>External links (e.g., Google Forms or the Play Store) open in your browser and are governed by those sites' own policies.</li>
+      </ul>
+
+      <h3>Security Practices</h3>
+      <ul>
+        <li>Data is stored via the operating system's sandboxing. Other apps cannot access it without your consent.</li>
+        <li>Use a device passcode and keep your OS updated to help safeguard local information.</li>
+      </ul>
+
+      <h3>Children's Data</h3>
+      <p>
+        AI Skills Hub is designed for learners aged 13 and over. Younger learners should only use the app under parental guidance.
+      </p>
+    </section>
+
+    <section id="terms-of-service">
+      <h2>Terms of Service</h2>
+
+      <h3>Acceptance of Terms</h3>
+      <p>
+        By installing or using AI Skills Hub, you agree to these Terms of Service. If you do not agree, please uninstall the app.
+      </p>
+
+      <h3>Local-Only Experience</h3>
+      <ul>
+        <li>All learning materials are bundled in the app. There are no subscription fees or locked paywalls.</li>
+        <li>Course completions and certifications grant in-app achievements only and are not formal industry credentials.</li>
+      </ul>
+
+      <h3>User Responsibilities</h3>
+      <ul>
+        <li>Provide accurate profile information if you choose to personalize the experience.</li>
+        <li>Respect the intellectual property of the course content and do not redistribute assets without permission.</li>
+        <li>Use the app for lawful purposes. Should future updates allow user submissions, do not upload harmful or infringing content.</li>
+      </ul>
+
+      <h3>External Resources</h3>
+      <p>
+        We may provide links to trusted resources (e.g., hackathon forms or tool guides). When you follow a link, you are subject to that destination's terms and policies.
+      </p>
+
+      <h3>Updates &amp; Changes</h3>
+      <ul>
+        <li>The app may receive updates that refine lessons, UI, or offline storage behavior.</li>
+        <li>Continued use after an update indicates your acceptance of any changes.</li>
+        <li>Significant legal updates will be highlighted within the app before new features are used.</li>
+      </ul>
+
+      <h3>Disclaimer</h3>
+      <p>
+        AI Skills Hub delivers educational content and skill-building exercises. We make no guarantees of job placement or other professional outcomes.
+        Participation in external hackathons or internships is subject to their specific eligibility criteria.
+      </p>
+
+      <h3>Termination</h3>
+      <p>
+        You may stop using the app at any time. We reserve the right to suspend access if the app is misused or tampered with.
+      </p>
+    </section>
+
+    <section id="contact" class="contact-card">
+      <h2>Contact the Team</h2>
+      <p>
+        Have a question, improvement idea, or need support? Reach the founders at
+        <a href="mailto:alpha7877990@gmail.com">alpha7877990@gmail.com</a>.
+      </p>
+      <p>
+        We aim to respond within 2 business days. Please include your device type and app version so we can help faster.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> AI Skills Hub. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
